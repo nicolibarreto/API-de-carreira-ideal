@@ -1,0 +1,16 @@
+{
+  "name": "career-roadmap-api",
+  "version": "1.0.0",
+  "description": "API para orientar um roteiro de carreira com base no perfil profissional do usuario.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "career",
+    "api",
+    "roadmap",
+    "mentor"
+  ],
+  "license": "MIT"
+}
